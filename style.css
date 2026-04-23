@@ -1,0 +1,46 @@
+* {
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 80px;
+    margin-top: 140px;
+}
+
+.box2 {
+    background: green;
+    height: 450px;
+    border: 10px solid rgb(145, 108, 60);
+}
+
+p {
+    font-size:xx-large;
+    margin-top: 15px;
+}
+
+.button1 {
+    color: #FFFFFF;
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    border: 0;
+    background: rgb(2, 105, 2);
+    font-size: 80px;
+    margin-top: 80px;
+}
+
+.button2 {
+    color: #FFFFFF;
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    border: 0;
+    background: rgb(138, 31, 31);
+    font-size: 80px;
+    margin-left: 80px;
+    margin-top: 80px;
+}
+
